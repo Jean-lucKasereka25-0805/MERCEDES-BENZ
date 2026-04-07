@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Mercedes-Benz | Innovation & Luxury</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <header>
+        <h1>MERCEDES-BENZ</h1>
+        <p>The Best or Nothing</p>
+    </header>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="models.html">Models</a>
+        <a href="technology.html">Technology</a>
+        <a href="history.html">History</a>
+        <a href="contact.html">Contact Us</a>
+    </nav>
+
+    <main class="container">
+        
+        <section class="column">
+            <h2>Luxury Reinvented</h2>
+            
+            <p>Mercedes-Benz has stood as a symbol of automotive excellence for over a century. From the first patent motorwagen to the modern electric EQS, the brand consistently pushes the boundaries of what is possible on four wheels.</p>
+            
+            <h3>Current Vehicle Categories</h3>
+            <ul>
+                <li>Sedans
+                    <ul>
+                        <li>A-Class</li>
+                        <li>C-Class</li>
+                        <li>E-Class</li>
+                        <li>S-Class Luxury</li>
+                        <li>Maybach Series</li>
+                    </ul>
+                </li>
+                <li>SUVs</li>
+                <li>Electric (EQ)</li>
+            </ul>
+
+            <h3>Model Specifications</h3>
+            <table>
+                <tr>
+                    <th>Model</th>
+                    <th>Horsepower</th>
+                    <th>0-60 mph</th>
+                </tr>
+                <tr>
+                    <td>C 300 Sedan</td>
+                    <td>255 hp</td>
+                    <td>6.0 sec</td>
+                </tr>
+                <tr>
+                    <td>AMG G 63</td>
+                    <td>577 hp</td>
+                    <td>4.5 sec</td>
+                </tr>
+            </table>
+        </section>
+
+        <section class="column">
+            <h2>Gallery & Media</h2>
+            
+            <div class="media-box">
+                <img src="car1.jpg" alt="S-Class" width="100%">
+                <p>The All-New S-Class</p>
+            </div>
+
+            <div class="media-box">
+                <video width="100%" controls>
+                    <source src="mercedes_ad.mp4" type="video/mp4">
+                    Your browser does not support the video tag.
+                </video>
+                <p>Official Brand Film</p>
+            </div>
+
+            <p>Our commitment to safety is unparalleled, featuring PRE-SAFE technology.</p>
+            <p>The interior craftsmanship utilizes the finest Nappa leather and sustainable wood.</p>
+            <p>Experience the MBUX Hyperscreen, a masterpiece of digital engineering.</p>
+            <p>Join the movement toward a carbon-neutral future with our Ambition 2039 initiative.</p>
+        </section>
+    </main>
+
+    <div style="padding: 20px;">
+        <h3>Starting MSRP Price List</h3>
+        <table>
+            <tr>
+                <th>Series</th>
+                <th>Starting Price</th>
+                <th>Availability</th>
+            </tr>
+            <tr>
+                <td>CLA Coupe</td>
+                <td>$43,000</td>
+                <td>In Stock</td>
+            </tr>
+            <tr>
+                <td>GLC SUV</td>
+                <td>$47,000</td>
+                <td>In Stock</td>
+            </tr>
+        </table>
+    </div>
+
+    <footer>
+        <p>&copy; 2026 Mercedes-Benz USA, LLC</p>
+        <p>Privacy Policy | Cookie Settings | Contact: 1-800-FOR-MERCEDES</p>
+    </footer>
+
+</body>
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    background-color: #f4f4f4; /* Background styling */
+    color: #333;
+}
+
+header {
+    background-color: #000;
+    color: white;
+    padding: 1rem 0;
+    text-align: center;
+}
+
+/* Menu bar - Requirement 6 */
+nav {
+    background: #222;
+    padding: 15px;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    margin: 0 15px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* 2 Columns Layout - Requirement 1 */
+.container {
+    display: flex;
+    flex-wrap: wrap;
+    padding: 20px;
+    gap: 20px;
+    border: 1px solid #ccc; /* Container styling */
+    border-radius: 8px;
+    margin: 20px;
+    background: white;
+}
+
+.column {
+    flex: 1;
+    min-width: 300px;
+}
+
+/* Media Containers - Requirement 2 */
+.media-box {
+    border: 2px solid #444;
+    padding: 10px;
+    margin-bottom: 10px;
+    text-align: center;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 20px 0;
+}
+
+th, td {
+    border: 1px solid #ddd;
+    padding: 12px;
+    text-align: left;
+}
+
+footer {
+    background: #000;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 50px;
+}
+</html>
